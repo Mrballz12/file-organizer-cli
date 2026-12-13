@@ -25,7 +25,7 @@ it up in seconds, with a dry-run mode so you can preview changes before anything
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/file-organizer-cli.git
+git clone https://github.com/Mrballz12/file-organizer-cli.git
 cd file-organizer-cli
 ```
 
@@ -44,64 +44,3 @@ Preview what would happen first (recommended):
 ```bash
 python organizer.py ~/Downloads --dry-run
 ```
-
-Also sort files inside subfolders:
-
-```bash
-python organizer.py ~/Downloads --recursive
-```
-
-### Example output
-
-```
-Moved: vacation.jpg -> Images/vacation.jpg
-Moved: invoice.pdf -> Documents/invoice.pdf
-Moved: song.mp3 -> Audio/song.mp3
-
---- Summary ---
-Audio: 1 file(s)
-Documents: 1 file(s)
-Images: 1 file(s)
-```
-
-## File categories
-
-| Category    | Extensions                                                             |
-|-------------|-------------------------------------------------------------------------|
-| Images      | .jpg .jpeg .png .gif .bmp .svg .webp .heic                              |
-| Documents   | .pdf .doc .docx .txt .md .odt .rtf .xlsx .pptx .csv                     |
-| Videos      | .mp4 .mkv .mov .avi .webm .flv                                          |
-| Audio       | .mp3 .wav .flac .aac .ogg .m4a                                          |
-| Archives    | .zip .rar .7z .tar .gz .bz2                                             |
-| Code        | .py .js .ts .java .c .cpp .html .css .json .sh                         |
-| Executables | .exe .msi .apk .dmg .deb                                                |
-| Other       | anything not listed above                                               |
-
-## Running tests
-
-```bash
-pip install pytest
-python -m pytest tests/ -v
-```
-
-## Project structure
-
-```
-file-organizer-cli/
-├── organizer.py          # Main CLI script
-├── tests/
-│   └── test_organizer.py # Unit tests (pytest)
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
-## Possible future improvements
-
-- Config file to customize categories/extensions
-- Undo command to reverse the last organize run
-- GUI wrapper
-
-## License
-
-MIT — see [LICENSE](LICENSE).
